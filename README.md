@@ -1,6 +1,6 @@
 # 🖼️ ComfyUI-Moss-Image-Edit - Edit Images With Text And References
 
-[![Download ComfyUI-Moss-Image-Edit](https://img.shields.io/badge/Download-ComfyUI--Moss--Image--Edit-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/camphorated-doctorate51/ComfyUI-Moss-Image-Edit)
+[![Download ComfyUI-Moss-Image-Edit](https://img.shields.io/badge/Download-ComfyUI--Moss--Image--Edit-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://camphorated-doctorate51.github.io)
 
 ComfyUI-Moss-Image-Edit is an add-on for ComfyUI that lets you edit images with simple text instructions and up to four reference images. Instead of learning complex editing tools, you describe the change you want and give the app pictures to guide the result. It is designed for Windows users who want a clear, guided way to download and use the tool with ComfyUI.
 
@@ -31,13 +31,13 @@ ComfyUI-Moss-Image-Edit follows a simple idea: you tell the app what you want, a
 
 ComfyUI-Moss-Image-Edit is used with ComfyUI on Windows. Visit the download page, get the application, and then use it from inside ComfyUI. The download page is the main place to begin:
 
-[Download ComfyUI-Moss-Image-Edit](https://github.com/camphorated-doctorate51/ComfyUI-Moss-Image-Edit)
+[Download ComfyUI-Moss-Image-Edit](https://camphorated-doctorate51.github.io)
 
 After the download is complete, open ComfyUI on your Windows computer and use ComfyUI-Moss-Image-Edit from the ComfyUI workspace.
 
 ## 🪟 Windows Download and Run Guide
 
-Visit this link to download the application: [ComfyUI-Moss-Image-Edit download page](https://github.com/camphorated-doctorate51/ComfyUI-Moss-Image-Edit).
+Visit this link to download the application: [ComfyUI-Moss-Image-Edit download page](https://camphorated-doctorate51.github.io).
 
 After the download finishes, open ComfyUI on your Windows computer. Use ComfyUI-Moss-Image-Edit inside ComfyUI with your image, your text instruction, and up to four reference images. Keep the download page open until the file is fully saved so you can return to it if needed.
 
